@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Naresh Food Carteing – Custom food carts and live catering</title>
+<meta name="claude:search" content="Website for Naresh Food Carteing, a creative shop that designs and builds custom food carts and runs live catering counters for weddings, events and street fronts. Visitors browse cart styles, see how a build works and send an enquiry on WhatsApp. Bold green and turmeric look, like a hand-painted street food sign.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF1E4;--ink:#14301F;--mute:#4a5f50;--line:#14301F33;--leaf:#1F4A31;--tur:#F2A900;--chili:#C8321E;--on-leaf:#EEF1E4;
+--d:"Bricolage Grotesque","Arial Narrow",Impact,sans-serif;--b:"Figtree",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F2517;--ink:#EEF1E4;--mute:#b4c2b6;--line:#EEF1E433;--leaf:#1F4A31;--on-leaf:#EEF1E4}}
+:root[data-theme="dark"]{--bg:#0F2517;--ink:#EEF1E4;--mute:#b4c2b6;--line:#EEF1E433;--leaf:#1F4A31;--on-leaf:#EEF1E4}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 var(--b);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tur);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1.25rem,4vw,3rem)}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+.logo{font:800 1.15rem/1 var(--d);text-decoration:none;letter-spacing:-.01em}
+nav{display:flex;gap:1.5rem;font-weight:500;font-size:.95rem}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline;text-decoration-color:var(--tur);text-underline-offset:6px;text-decoration-thickness:3px}
+.hero{padding:clamp(1.5rem,5vw,4rem) 0 clamp(3rem,7vw,6rem)}
+h1{font:800 clamp(3.4rem,11.5vw,10.5rem)/.86 var(--d);letter-spacing:-.045em;margin:0;font-stretch:75%}
+h1 span{display:block}
+h1 .l2{color:var(--chili)}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:2rem;align-items:end;margin-top:2rem}
+.hero p{font-size:1.2rem;max-width:34ch;margin:0 0 1.5rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-block;padding:.9rem 1.5rem;border-radius:999px;font:600 1rem var(--b);text-decoration:none;border:2px solid var(--ink);cursor:pointer;background:none;color:var(--ink)}
+.btn.main{background:var(--tur);border-color:var(--tur);color:#14301F}
+.btn:hover{transform:translateY(-2px)}
+.cartwrap svg{width:100%;height:auto;display:block;overflow:visible}
+.wheel{transform-box:fill-box;transform-origin:center;animation:roll 2.4s linear 1 .3s}
+@keyframes roll{to{transform:rotate(720deg)}}
+.cartwrap{animation:arrive 1.6s cubic-bezier(.2,.8,.2,1) 1 both}
+@keyframes arrive{from{transform:translateX(40%);opacity:0}to{transform:none;opacity:1}}
+.ticker{background:var(--leaf);color:var(--on-leaf);padding:1rem 0;overflow:hidden;white-space:nowrap;font:800 1.4rem var(--d)}
+.ticker div{display:flex;gap:2.5rem;width:max-content;padding-left:2.5rem}
+section{padding:clamp(3.5rem,8vw,7rem) 0}
+h2{font:800 clamp(2.2rem,5.5vw,4.2rem)/.95 var(--d);letter-spacing:-.03em;margin:0 0 .5rem;max-width:16ch}
+.lead{color:var(--mute);max-width:52ch;margin:0 0 3rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;gap:1.5rem;align-items:baseline;padding:1.6rem 0;border-top:2px solid var(--ink)}
+.row:last-child{border-bottom:2px solid var(--ink)}
+.row h3{font:800 clamp(1.6rem,3vw,2.3rem)/1 var(--d);margin:0;letter-spacing:-.02em}
+.row p{margin:0;color:var(--mute)}
+.tag{font-weight:600;color:var(--chili);white-space:nowrap}
+.styles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.style{border:2px solid var(--ink);border-radius:6px;padding:1.25rem 1.25rem 1.5rem}
+.style:nth-child(2){border-radius:60px 6px 6px 6px}
+.style:nth-child(3){border-radius:6px 6px 60px 6px}
+.style svg{width:100%;height:auto;display:block;margin-bottom:.75rem}
+.style h3{font:800 1.4rem var(--d);margin:0 0 .25rem}
+.style p{margin:0;color:var(--mute);font-size:.98rem}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s}
+.steps li{counter-increment:s;padding:0 1.25rem 0 0;border-top:6px solid var(--tur);padding-top:1rem}
+.steps li::before{content:counter(s);font:800 3.2rem/1 var(--d);display:block;color:var(--chili)}
+.steps h3{font:800 1.3rem var(--d);margin:.4rem 0 .25rem}
+.steps p{margin:0;color:var(--mute);font-size:.98rem}
+.contact{background:var(--leaf);color:var(--on-leaf)}
+.contact h2{max-width:12ch}
+.contact .lead{color:#cfdccf}
+form{display:grid;gap:1rem;max-width:560px}
+label{display:grid;gap:.35rem;font-weight:600;font-size:.95rem}
+input,select,textarea{font:400 1rem var(--b);padding:.85rem 1rem;border-radius:8px;border:2px solid #EEF1E455;background:#0F2517;color:#EEF1E4;width:100%}
+textarea{min-height:110px;resize:vertical}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.cgrid dl{margin:0}.cgrid dt{font-weight:600;color:var(--tur);margin-top:1.25rem}.cgrid dd{margin:.15rem 0 0;font-size:1.15rem}
+.note{font-size:.9rem;color:#cfdccf;min-height:1.4em;margin:0}
+footer{padding:2rem 0;font-size:.9rem;color:var(--mute)}
+@media (max-width:860px){
+.hero-grid,.cgrid{grid-template-columns:1fr}.styles{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr;gap:2rem 1rem}
+.row{grid-template-columns:1fr;gap:.5rem}nav{display:none}.style:nth-child(n){border-radius:6px}}
+@media (prefers-reduced-motion:reduce){.wheel,.cartwrap{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="cart" viewBox="0 0 480 340">
+ <g fill="var(--a1)"><path d="M60 70h360l30 70H30z"/></g>
+ <g fill="var(--a2)">
+  <path d="M120 70h60l-12 70h-60z"/><path d="M240 70h60l12 70h-60z" transform="translate(-60 0)"/><path d="M300 70h60l12 70h-60z"/><path d="M180 70h60l-6 70h-60z" opacity="0"/>
+  <path d="M180 70h60v70h-60z" opacity="0"/><path d="M360 70h60l30 70h-60z" opacity="0"/>
+ </g>
+ <g fill="var(--a2)"><path d="M180 70h60l-2 70h-60zM300 70h60l8 70h-60zM60 70h60l-8 70H30z" opacity="0"/></g>
+ <g fill="var(--a2)"><rect x="90" y="70" width="60" height="70" transform="skewX(-8) translate(12 0)"/><rect x="210" y="70" width="60" height="70" transform="skewX(0)"/><rect x="330" y="70" width="60" height="70" transform="skewX(8) translate(-12 0)"/></g>
+ <g fill="var(--a1)"><circle cx="45" cy="140" r="15"/><circle cx="105" cy="140" r="15"/><circle cx="165" cy="140" r="15"/><circle cx="225" cy="140" r="15"/><circle cx="285" cy="140" r="15"/><circle cx="345" cy="140" r="15"/><circle cx="405" cy="140" r="15"/></g>
+ <rect x="80" y="70" width="8" height="150" fill="#14301F"/><rect x="392" y="70" width="8" height="150" fill="#14301F"/>
+ <rect x="100" y="190" width="280" height="90" rx="6" fill="var(--body)"/>
+ <rect x="86" y="178" width="308" height="16" rx="4" fill="#14301F"/>
+ <ellipse cx="170" cy="170" rx="42" ry="12" fill="#8a8f8a"/><path d="M130 170h80v10h-80z" fill="#8a8f8a"/><ellipse cx="170" cy="168" rx="36" ry="8" fill="#C8321E"/>
+ <rect x="250" y="146" width="90" height="32" rx="4" fill="#EEF1E4"/><rect x="258" y="154" width="60" height="5" fill="#14301F"/><rect x="258" y="164" width="40" height="5" fill="#14301F"/>
+ <rect x="124" y="214" width="232" height="46" rx="4" fill="#14301F" opacity=".18"/>
+ <path d="M380 240h50" stroke="#14301F" stroke-width="8" stroke-linecap="round"/>
+ <g class="wheel"><circle cx="150" cy="298" r="34" fill="#14301F"/><circle cx="150" cy="298" r="22" fill="#EEF1E4"/><path d="M150 276v44M128 298h44M134 282l32 32M166 282l-32 32" stroke="#14301F" stroke-width="4"/></g>
+ <g class="wheel"><circle cx="330" cy="298" r="34" fill="#14301F"/><circle cx="330" cy="298" r="22" fill="#EEF1E4"/><path d="M330 276v44M308 298h44M314 282l32 32M346 282l-32 32" stroke="#14301F" stroke-width="4"/></g>
+</symbol>
+</svg>
+
+<div class="wrap">
+ <header>
+  <a class="logo" href="#top">Naresh Food Carteing</a>
+  <nav aria-label="Main"><a href="#builds">What we build</a><a href="#styles">Cart styles</a><a href="#process">How it works</a><a href="#contact">Enquire</a></nav>
+ </header>
+ <main id="top">
+ <div class="hero">
+  <h1><span>Naresh</span><span class="l2">Food</span><span>Carteing</span></h1>
+  <div class="hero-grid">
+   <div>
+    <p>We design and build custom food carts, then run them at your wedding, launch or street corner.</p>
+    <div class="btns"><a class="btn main" href="#contact">Plan my cart</a><a class="btn" href="#styles">See cart styles</a></div>
+   </div>
+   <div class="cartwrap"><svg viewBox="0 0 480 340" role="img" aria-label="Illustration of a food cart with a striped awning" style="--a1:#F2A900;--a2:#C8321E;--body:#1F4A31"><use href="#cart"/></svg></div>
+  </div>
+ </div>
+ </main>
+</div>
+
+<div class="ticker" aria-hidden="true"><div><span>Chaat counters</span><span>Dosa carts</span><span>Filter coffee bars</span><span>Wedding live stations</span><span>Juice and sugarcane carts</span><span>Chaat counters</span><span>Dosa carts</span><span>Filter coffee bars</span></div></div>
+
+<section id="builds"><div class="wrap">
+ <h2>One shop. Cart, kitchen and crew.</h2>
+ <p class="lead">Most people hire a fabricator and a caterer separately. We do both, so the cart is built around the food you serve.</p>
+ <div class="row"><h3>Custom cart build</h3><p>Steel frame, awning, counter and storage sized to your menu, painted in your colours with your name on the front.</p><span class="tag">Made to order</span></div>
+ <div class="row"><h3>Live catering</h3><p>We bring the cart, the cooks and the stock to your event and serve from it for as long as you need.</p><span class="tag">Weddings and events</span></div>
+ <div class="row"><h3>Cart rental</h3><p>Borrow one of our ready carts for a day or a season. Fuel, gas and cleaning are handled by us.</p><span class="tag">By the day</span></div>
+</div></section>
+
+<section id="styles" style="padding-top:0"><div class="wrap">
+ <h2>Three carts to start from.</h2>
+ <p class="lead">Every build begins with one of these shapes. Colours, signage and layout change to suit you.</p>
+ <div class="styles">
+  <article class="style"><svg viewBox="0 0 480 340" role="img" aria-label="Turmeric and chili striped cart" style="--a1:#F2A900;--a2:#C8321E;--body:#C8321E"><use href="#cart"/></svg><h3>The Street Stall</h3><p>Open front, wide counter, built for fast queues and chaat, dosa or tea.</p></article>
+  <article class="style"><svg viewBox="0 0 480 340" role="img" aria-label="Green and white striped cart" style="--a1:#EEF1E4;--a2:#1F4A31;--body:#F2A900"><use href="#cart"/></svg><h3>The Garden Cart</h3><p>Light and tall, with room for juices, fruit and fresh displays at day events.</p></article>
+  <article class="style"><svg viewBox="0 0 480 340" role="img" aria-label="Blue and yellow striped cart" style="--a1:#F2A900;--a2:#2459A6;--body:#14301F"><use href="#cart"/></svg><h3>The Night Counter</h3><p>Built-in lighting and a deep grill bay for wedding evenings and late service.</p></article>
+ </div>
+</div></section>
+
+<section id="process" style="padding-top:0"><div class="wrap">
+ <h2>From idea to first order.</h2>
+ <p class="lead">A typical build takes a few weeks. We tell you the exact timeline after the first call.</p>
+ <ol class="steps">
+  <li><h3>Talk</h3><p>Tell us your menu, where you will serve and how many people.</p></li>
+  <li><h3>Sketch</h3><p>We send a drawing and a fixed quote for you to approve.</p></li>
+  <li><h3>Build</h3><p>The cart is welded, wired and painted in our workshop.</p></li>
+  <li><h3>Serve</h3><p>We deliver it, train your team or staff it ourselves.</p></li>
+ </ol>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap cgrid">
+ <div>
+  <h2>Tell us what you want to serve.</h2>
+  <p class="lead">Send a few details and we will reply on WhatsApp with next steps.</p>
+  <dl><dt>Workshop</dt><dd>Puducherry</dd><dt>Reply time</dt><dd>Within one working day</dd></dl>
+ </div>
+ <div>
+  <div id="f" role="group" aria-label="Enquiry" style="display:grid;gap:1rem;max-width:560px">
+   <label>Your name<input id="n" autocomplete="name"></label>
+   <label>What do you need?<select id="t"><option>Custom cart build</option><option>Live catering</option><option>Cart rental</option></select></label>
+   <label>Menu or event details<textarea id="m" placeholder="Example: dosa cart for a wedding on 14 March, 300 guests"></textarea></label>
+   <button class="btn main" id="send" type="button">Send on WhatsApp</button>
+   <p class="note" id="note" role="status"></p>
+  </div>
+ </div>
+</div></section>
+
+<div class="wrap"><footer>© 2026 Naresh Food Carteing. Custom food carts and live catering.</footer></div>
+
+<script>
+var WHATSAPP_NUMBER="910000000000"; // replace with your number: country code + number, digits only
+document.getElementById("send").addEventListener("click",function(){
+ var n=document.getElementById("n").value.trim(),t=document.getElementById("t").value,m=document.getElementById("m").value.trim(),note=document.getElementById("note");
+ if(!n||!m){note.textContent="Add your name and a few details so we can reply properly.";return}
+ var text="Hello Naresh Food Carteing, I am "+n+". I need: "+t+". Details: "+m;
+ note.textContent="Opening WhatsApp with your message.";
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(text),"_blank","noopener");
+});
+</script>
+</body>
+</html>
